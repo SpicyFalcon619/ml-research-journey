@@ -1,5 +1,7 @@
 # ML Research Journey
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24795720-0A7BBB)](https://doi.org/10.5281/zenodo.24795720)
+
 My path into machine learning and AI research, from the first line of Python up to deep learning. Everything is written for a beginner and followed in order, with real code and the real output it printed.
 
 **[Read it as a site: the ML Field Guide](https://SpicyFalcon619.github.io/ml-research-journey/)**
