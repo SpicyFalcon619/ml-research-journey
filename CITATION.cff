@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this learning resource, please cite it using the metadata below. It is a work in progress; cite the version you used."
+type: software
+title: "ML Research Journey (ML Field Guide): a beginner's path into machine learning, work in progress"
+abstract: >-
+  A learning record and interactive guide, written while learning machine learning from the ground up.
+  The finished stages cover Python, NumPy, pandas, the basics of classical machine learning with
+  scikit-learn, and the PyTorch training workflow. Every lesson is a program that was actually run,
+  shown beside the output it really printed, and the site lets readers edit and run Python in the
+  browser. This is a work in progress: later stages (for example regularization, cross-validation,
+  ensembles, deeper deep-learning topics and ML engineering) are not written yet. It is a learning
+  resource, not a research result.
+authors:
+  - family-names: Hossain
+    given-names: Ahmad Maruf
+    orcid: "https://orcid.org/0009-0007-2157-108X"
+    affiliation: "United International University, Dhaka, Bangladesh"
+version: 0.1.0
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com/SpicyFalcon619/ml-research-journey"
+url: "https://spicyfalcon619.github.io/ml-research-journey/"
+keywords:
+  - machine learning
+  - education
+  - learning in public
+  - Python
+  - NumPy
+  - pandas
+  - scikit-learn
+  - PyTorch
+references:
+  - type: software
+    title: "Learn PyTorch for Deep Learning"
+    authors:
+      - family-names: Bourke
+        given-names: Daniel
+    url: "https://github.com/mrdbourke/pytorch-deep-learning"
+    license: MIT
+    notes: "Course notebooks that parts of the PyTorch section are based on. See NOTICE.md."
