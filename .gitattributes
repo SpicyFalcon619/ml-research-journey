@@ -1,0 +1,6 @@
+# Keep the Kaggle Titanic competition data out of the downloadable source archive (GitHub "Download ZIP",
+# release archives and the Zenodo snapshot). The files stay in the repository and are still used by the
+# lessons and the published site. See NOTICE.md.
+Classical_ML/train.csv export-ignore
+Classical_ML/test.csv export-ignore
+Classical_ML/gender_submission.csv export-ignore
